@@ -1,0 +1,36 @@
+[2026-05-14 19:32:41] LOAD_CSV | users=800, posts=2500, interactions=10000, topics=8
+[2026-05-14 19:33:00] CLEAN_USERS | rows=800, epoch_dates_nulled=13, locations_filled=16
+[2026-05-14 19:33:00] CLEAN_POSTS | rows_in=2500, rows_out=2481, duplicates_removed=19, unparseable_timestamps_dropped=0
+[2026-05-14 19:33:00] CLEAN_INTERACTIONS | rows_in=10000, rows_out=10000, unparseable_dropped=0
+[2026-05-14 19:33:00] CLEAN_ALL_COMPLETE
+[2026-05-14 19:33:31] EXCLUDE_BOTS | bot_users=20, posts_removed=74, interactions_removed=238
+[2026-05-14 19:33:33] NEST | topics=8, users=780, orphan_posts=25, orphan_inter=451
+[2026-05-14 19:33:33] SAVE_SNAPSHOT | /Users/ojdon/Downloads/prototype/data/snapshot.json
+[2026-05-14 23:43:06] NEST | topics=1, users=2, orphan_posts=0, orphan_inter=0
+[2026-05-14 23:43:06] SAVE_SQL | /private/var/folders/ck/mf_3mwdn3tn8pzrqbq_0tc7c0000gn/T/pytest-of-ojdon/pytest-0/test_save_to_sql0/test.db
+[2026-05-14 23:44:26] LOAD_SNAPSHOT | /Users/ojdon/Downloads/prototype/data/snapshot.json
+[2026-05-14 23:44:31] SAVE_SQL | /Users/ojdon/Downloads/prototype/data/analytics.db
+[2026-05-14 23:45:22] SAVE_SQL | /Users/ojdon/Downloads/prototype/data/analytics.db
+[2026-05-15 22:08:02] LOAD_SNAPSHOT | /Users/ojdon/Downloads/prototype/data/snapshot.json
+[2026-05-15 22:27:49] STATS | metric=interactions_per_post
+[2026-05-15 22:27:50] STATS | metric=interactions_per_post
+[2026-05-15 22:28:00] STATS | metric=interactions_per_user
+[2026-05-15 22:28:04] MERGE_REPORT_PATTERNS | rows=6
+[2026-05-15 22:28:05] MERGE_REPORT_PATTERNS | rows=6
+[2026-05-15 22:28:14] PIVOT_HOUR_TOPIC | shape=(24, 9)
+[2026-05-15 22:28:25] CORR_MOD_REPORTS | topics=8
+[2026-05-15 22:28:33] EXCLUDE_BOTS | bot_users=0, posts_removed=0, interactions_removed=0
+[2026-05-15 22:28:40] CATEGORICAL_3WAY | rows=30
+[2026-05-15 22:39:18] LOAD_SNAPSHOT | /Users/ojdon/Downloads/prototype/data/snapshot.json
+[2026-05-15 22:41:01] EXCLUDE_BOTS | bot_users=0, posts_removed=0, interactions_removed=0
+[2026-05-15 22:41:02] EXCLUDE_BOTS | bot_users=0, posts_removed=0, interactions_removed=0
+[2026-05-15 22:41:03] CATEGORICAL_3WAY | rows=30
+[2026-05-15 23:45:27] STATS | metric=interaction_type
+[2026-05-15 23:45:32] STATS | metric=interactions_per_user
+[2026-05-15 23:45:34] STATS | metric=interactions_per_post
+[2026-05-15 23:45:46] CORR_MOD_REPORTS | topics=8
+[2026-05-15 23:46:12] CATEGORICAL_3WAY | rows=30
+[2026-05-15 23:46:21] CATEGORICAL_3WAY | rows=30
+[2026-05-15 23:46:25] PIVOT_HOUR_TOPIC | shape=(24, 9)
+[2026-05-16 00:29:23] STATS | metric=interactions_per_post
+[2026-05-16 00:30:57] STATS | metric=interactions_per_user
